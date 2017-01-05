@@ -2,3 +2,5 @@
 * [Software setup](https://github.com/Darksector326/CosmoCode/wiki/Setups)
 * [Code snippets](https://github.com/Darksector326/CosmoCode/wiki/Snippets)
 * [Software projects](https://github.com/Darksector326/CosmoCode/wiki/Softwares)
+* [Tutorials](https://github.com/Darksector326/CosmoCode/wiki/Tutorials)
+* [Editors, IDEs, tools](https://github.com/Darksector326/CosmoCode/wiki/Editors)
