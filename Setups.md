@@ -7,3 +7,7 @@ Installing software can be tricky and annoying. We make an attempt to document s
 ## python
 
 ### Anaconda
+
+## PolSpice
+
+## HEALPix

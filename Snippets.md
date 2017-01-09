@@ -7,9 +7,27 @@
 <a name='python' />
 # Python
 
-```py
-def tmp():
-  pass
+## Import from sibling directory
+
+Assuming you have the following directory structure:
+
+```bash
+package
+├── file2.py
+├── notebooks
+│   ├── notebook.ipynb
+├── src
+│   ├── core.py
+│   ├── __init__.py
+```
+It's not straightforward to import things from `src` in the notebook. Here, the following snippet allows imports from sibling directories: 
+
+```python
+import sys, os
+
+pathup = os.path.abspath(os.path.join(
+    os.path.dirname('__file__'), os.path.pardir))
+sys.path.insert(0, pathup)
 ```
 
 <a name='c++' />
