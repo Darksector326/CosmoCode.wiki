@@ -11,6 +11,9 @@
 * A great, concise [guide](http://python-3-for-scientists.readthedocs.io/en/latest/) on the differences between python2 and python3 for scientists.
 * A short [guide](http://peterdowns.com/posts/first-time-with-pypi.html) to submitting a python package to PyPI
 
+### bash
+* This [guide](https://www.blockloop.io/mastering-bash-and-terminal) on mastering bash and the terminal is highly recommendable.
+
 ### Misc
 * [Markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * This [techical development guide](https://www.google.com/about/careers/students/guide-to-technical-development.html) by google offers a great collection of resources and is originally designed to help people develop their technical skills (academically and non-academically) through self-paced, hands-on learning. This collection includes e.g. a [course on code design](https://www.udacity.com/course/design-of-computer-programs--cs212) and a [beginner's guide for python](https://developers.google.com/edu/python/).
