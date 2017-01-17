@@ -1,8 +1,12 @@
-# Softwares
+# External codes
+
+This site lists some of the more interesting software projects for astronomy.
+Most, if not all, are developed on github and contributions are possible.
 
 ## python
 
-A very subjective and incomplete list of python modules, not including very basic ones like scipy, numpy, or pandas.
+A very subjective and incomplete list of python modules, not including very
+basic ones like scipy, numpy, or pandas.
 
 ### Machine learning
 * [scikit-learn](http://scikit-learn.org/stable/)
