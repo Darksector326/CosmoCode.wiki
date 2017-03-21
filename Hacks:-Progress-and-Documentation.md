@@ -19,4 +19,4 @@ Participants: Daniel
 
 Idea: Create a [PySM](https://github.com/bthorne93/PySM_public) branch that is python3 compatible.
 
-Results: 
+Results: First results are in this [repo](https://github.com/DanielLenz/PySM_public/tree/py3), but some incompatibilities with healpy are still present.
