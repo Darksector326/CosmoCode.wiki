@@ -1,4 +1,5 @@
 * [Home](https://github.com/Darksector326/CosmoCode/wiki)
+* [Hacks Documentation](https://github.com/Darksector326/CosmoCode/wiki/Hacks:-Progress-and-Documentation)
 * [Software setup](https://github.com/Darksector326/CosmoCode/wiki/Setups)
 * [Code snippets](https://github.com/Darksector326/CosmoCode/wiki/Snippets)
 * [Internal codes](https://github.com/Darksector326/CosmoCode/wiki/Codes_internal)
