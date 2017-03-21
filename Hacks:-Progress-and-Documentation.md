@@ -13,3 +13,10 @@ Participants: Andres, Tim
 Idea: Build Covariance Emulator
 
 Results: successfully computed 50 covs, check for pos def.
+
+## 3. Port PySM to python3
+Participants: Daniel
+
+Idea: Create a [PySM](https://github.com/bthorne93/PySM_public) branch that is python3 compatible.
+
+Results: 
