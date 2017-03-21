@@ -1,5 +1,6 @@
-# 1. CosmoLike MG extension (alpha params):
- 
+# March 21:
+
+## CosmoLike MG Extension (alpha parameterization):  
 Participants: Phil, Tim
 
 Idea: Implement Hi-CLASS into CosmoLike
