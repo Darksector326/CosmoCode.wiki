@@ -5,6 +5,7 @@
 5. <a href="#bash">Bash</a>
 
 <a name='python' />
+
 # Python
 
 ## Import from sibling directory
@@ -28,6 +29,16 @@ import sys, os
 pathup = os.path.abspath(os.path.join(
     os.path.dirname('__file__'), os.path.pardir))
 sys.path.insert(0, pathup)
+```
+
+## Merging two dicts in python3
+
+```python
+>>> x = {'a': 1, 'b': 2}
+>>> y = {'b':3, 'c': 4}
+>>> z = {**x, **y}
+>>> z
+{'c': 4, 'b': 3, 'a': 1}
 ```
 
 <a name='c++' />
