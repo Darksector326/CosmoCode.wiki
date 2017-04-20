@@ -3,8 +3,6 @@
 * [Software setup](https://github.com/Darksector326/CosmoCode/wiki/Setups)
 * [Code snippets](https://github.com/Darksector326/CosmoCode/wiki/Snippets)
 * [Internal codes](https://github.com/Darksector326/CosmoCode/wiki/Codes_internal)
-  * [page1]()
-  * [page2]()
 * [External codes](https://github.com/Darksector326/CosmoCode/wiki/Codes_external)
 * [Tutorials](https://github.com/Darksector326/CosmoCode/wiki/Tutorials)
 * [Editors, IDEs, tools](https://github.com/Darksector326/CosmoCode/wiki/Editors)
