@@ -9,7 +9,8 @@
 ### python
 * A great cookiecutter template for [python packages](https://github.com/audreyr/cookiecutter-pypackage) by Audrey Greenfeld, covering not only the package itself, but also the integration of Travis CI and the hosting in the Python Package Index (PyPI).
 * A great, concise [guide](http://python-3-for-scientists.readthedocs.io/en/latest/) on the differences between python2 and python3 for scientists.
-* A short [guide](http://peterdowns.com/posts/first-time-with-pypi.html) to submitting a python package to PyPI
+* A short [guide](http://peterdowns.com/posts/first-time-with-pypi.html) to submitting a python package to PyPI.
+* An excellent [scikit-learn tutorial](https://github.com/jakevdp/sklearn_tutorial) by Jake VanderPlas.
 
 ### bash
 * This [guide](https://www.blockloop.io/mastering-bash-and-terminal) on mastering bash and the terminal is highly recommendable.
