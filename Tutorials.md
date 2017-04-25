@@ -1,8 +1,13 @@
 # Tutorials
 
-## Statistics
+## Statistics & machine learning
 
 * [Fitting a straight line](https://arxiv.org/abs/1008.4686): An excellent tutorial by Hogg et al. on how to properly fit a simple linear relation to data.
+* Different python machine learning courses
+  * [astroml library](http://www.astroml.org)
+  * [Blog entry on machine learning](https://www.dataquest.io/blog/machine-learning-python/)
+  * [datacamp on python machine learning](https://www.datacamp.com/community/tutorials/machine-learning-python#gs.C8ilnpA)
+  * An excellent [scikit-learn tutorial](https://github.com/jakevdp/sklearn_tutorial) by Jake VanderPlas.
 
 ## Programming
 
@@ -10,7 +15,6 @@
 * A great cookiecutter template for [python packages](https://github.com/audreyr/cookiecutter-pypackage) by Audrey Greenfeld, covering not only the package itself, but also the integration of Travis CI and the hosting in the Python Package Index (PyPI).
 * A great, concise [guide](http://python-3-for-scientists.readthedocs.io/en/latest/) on the differences between python2 and python3 for scientists.
 * A short [guide](http://peterdowns.com/posts/first-time-with-pypi.html) to submitting a python package to PyPI.
-* An excellent [scikit-learn tutorial](https://github.com/jakevdp/sklearn_tutorial) by Jake VanderPlas.
 
 ### bash
 * This [guide](https://www.blockloop.io/mastering-bash-and-terminal) on mastering bash and the terminal is highly recommendable.
