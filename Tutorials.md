@@ -19,6 +19,15 @@
 ### bash
 * This [guide](https://www.blockloop.io/mastering-bash-and-terminal) on mastering bash and the terminal is highly recommendable.
 
+### stan
+
+* The machine-learning language [stan](http://mc-stan.org/) interfaces with many popular languages.
+
 ### Misc
 * [Markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * This [techical development guide](https://www.google.com/about/careers/students/guide-to-technical-development.html) by google offers a great collection of resources and is originally designed to help people develop their technical skills (academically and non-academically) through self-paced, hands-on learning. This collection includes e.g. a [course on code design](https://www.udacity.com/course/design-of-computer-programs--cs212) and a [beginner's guide for python](https://developers.google.com/edu/python/).
+
+## Competitions, problems and puzzles
+
+* [kaggle](https://www.kaggle.com) offers a great variety of different problems that are often solved through machine learning and image analysis.
+* [Project Euler](https://projecteuler.net) combines mathematics and programming to tackle some 600 short problems.
