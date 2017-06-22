@@ -5,12 +5,17 @@
   * autocomplete-python and python-tools
   * git-plus
   * linter and linter-pep8
+* [vim](http://www.vim.org) 
+
+# Latex
 
 * [Texpad](http://texpadapp.com)
+* [overleaf](https://www.overleaf.com)
 
 # Documentation
 
 * [Dash](https://kapeli.com/dash)
+* [stackoverflow](http://stackoverflow.com)
 
 # Git
 
