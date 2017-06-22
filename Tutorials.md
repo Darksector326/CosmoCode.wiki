@@ -2,7 +2,7 @@
 
 ## Statistics & machine learning
 
-* [Fitting a straight line](https://arxiv.org/abs/1008.4686): An excellent tutorial by Hogg et al. on how to properly fit a simple linear relation to data.
+* [Fitting a straight line](https://arxiv.org/abs/1008.4686): An excellent tutorial by Hogg et al. on how to properly fit a simple linear relation to data. It was recently re-visted and corrected by Dan Foreman-Mackey [here](http://dan.iel.fm/posts/fitting-a-plane/).
 * Different python machine learning courses
   * [astroml library](http://www.astroml.org)
   * [Blog entry on machine learning](https://www.dataquest.io/blog/machine-learning-python/)
