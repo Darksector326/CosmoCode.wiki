@@ -15,6 +15,10 @@
 * A great cookiecutter template for [python packages](https://github.com/audreyr/cookiecutter-pypackage) by Audrey Greenfeld, covering not only the package itself, but also the integration of Travis CI and the hosting in the Python Package Index (PyPI).
 * A great, concise [guide](http://python-3-for-scientists.readthedocs.io/en/latest/) on the differences between python2 and python3 for scientists.
 * A short [guide](http://peterdowns.com/posts/first-time-with-pypi.html) to submitting a python package to PyPI.
+* Cheatsheets
+  * [pandas](https://github.com/pandas-dev/pandas/blob/master/doc/cheatsheet/Pandas_Cheat_Sheet.pdf)
+  * [bokeh](https://s3.amazonaws.com/assets.datacamp.com/blog_assets/Python_Bokeh_Cheat_Sheet.pdf)
+  * [numpy](https://s3.amazonaws.com/assets.datacamp.com/blog_assets/Numpy_Python_Cheat_Sheet.pdf)
 
 ### bash
 * This [guide](https://www.blockloop.io/mastering-bash-and-terminal) on mastering bash and the terminal is highly recommendable.
