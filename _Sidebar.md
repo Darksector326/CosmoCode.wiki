@@ -6,3 +6,4 @@
 * [External codes](https://github.com/Darksector326/CosmoCode/wiki/Codes_external)
 * [Tutorials](https://github.com/Darksector326/CosmoCode/wiki/Tutorials)
 * [Editors, IDEs, tools](https://github.com/Darksector326/CosmoCode/wiki/Editors)
+* [Blogs](https://github.com/Darksector326/CosmoCode/wiki/Blogs)
